@@ -80,10 +80,18 @@ nav{
 .purple{ color: violet; }
 .ppl{ color: purple; }
 
-.hero h1{ font-size: 50px; }
-.h3{ font-size: 50px; margin-top: 20px; }
-.hh3{ color: gray; margin-top: 10px; }
-.tute{ color: gray; margin-top: 50px; }
+.hero h1{
+     font-size: 50px; 
+}
+.h3{ 
+    font-size: 50px; margin-top: 20px; 
+}
+.hh3{
+     color: gray; margin-top: 10px; 
+}
+.tute{
+     color: gray; margin-top: 50px; 
+}
 
 .projects{
     min-height: 100vh;
